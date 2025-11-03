@@ -1,7 +1,6 @@
 public class Auto {
     private String brand;
+    private Person owner;
 
-    public Auto(String brand) {
-        this.brand = brand;
-    }
+
 }
